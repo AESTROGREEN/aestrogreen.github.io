@@ -1,1 +1,23 @@
-# favstar-christmas
+# Fav Star Christmas
+
+A small static page of free presents: open source skills and apps.
+Built for www.favstar.christmas.
+
+> Made for India, the USA, the UK, the EU and Singapore only. We do not offer it for use in any other place. This is a notice, not a licence term.
+
+## Credits
+
+Made by Raj Basu (Aparajit Basu).
+
+- LinkedIn: <https://www.linkedin.com/in/rajbasu>
+- Email: <contactrajbasu@gmail.com>
+- Business phone: +91 99586 25568
+
+Free and open source, under the MIT licence. See [LICENSE.txt](LICENSE.txt).
+
+## Notes
+
+- No cookies. No trackers. No forms.
+- Set in Ubuntu. The font licence sits in `fonts/UBUNTU-LICENCE.txt`.
+- Independent project. Not affiliated with, endorsed by or sponsored by OpenAI or Anthropic.
+- ChatGPT and OpenAI are trade marks of OpenAI. Claude is a trade mark of Anthropic.
