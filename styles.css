@@ -15,7 +15,7 @@ body{margin:0;background:var(--page-bg);color:var(--ink);font-family:var(--sans)
 img,svg{display:block;max-width:100%}
 a{color:var(--blue);text-underline-offset:2px}
 a:focus-visible,.skip:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:2px}
-.night a:focus-visible{outline-color:var(--gold)}
+.night a:focus-visible,.skip:focus-visible{outline-color:var(--gold)}
 .skip{position:absolute;left:-999px;top:8px;background:var(--surface);color:var(--navy);padding:8px 12px;z-index:5}
 .skip:focus{left:8px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 var(--gutter)}
@@ -23,11 +23,13 @@ a:focus-visible,.skip:focus-visible{outline:3px solid var(--navy);outline-offset
 
 /* Night sky */
 .night{position:relative;overflow:hidden;background:var(--navy);color:var(--mist)}
-.night::before,.night::after{content:"";position:absolute;inset:-200px 0 0 0;pointer-events:none;
+.night::before,.night::after{content:"";position:absolute;inset:-840px 0 0 0;pointer-events:none;
   background-image:radial-gradient(circle,rgba(255,255,255,.75) 1.4px,transparent 1.8px),radial-gradient(circle,rgba(213,224,238,.5) 1px,transparent 1.4px);
-  background-size:120px 120px,70px 70px;background-position:0 0,35px 20px;animation:snow 18s linear infinite}
-.night::after{background-size:190px 190px;background-position:60px 40px;opacity:.6;animation-duration:28s}
-@keyframes snow{to{transform:translateY(200px)}}
+  background-size:120px 120px,70px 70px;background-position:0 0,35px 20px;animation:snow-a 75.6s linear infinite}
+.night::after{background-size:190px 190px;background-position:60px 40px;opacity:.6;animation:snow-b 26.6s linear infinite}
+/* Each fall is a whole number of tiles, so the loop has no jump. Speeds match the old 18s and 28s. */
+@keyframes snow-a{to{transform:translateY(840px)}}
+@keyframes snow-b{to{transform:translateY(190px)}}
 .night > *{position:relative;z-index:1}
 
 .top{display:flex;align-items:center;gap:12px;padding-top:20px;padding-bottom:8px}
