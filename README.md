@@ -1,7 +1,7 @@
 # Fav Star Christmas
 
 A small static page of free presents: open source skills and apps.
-Built for www.favstar.christmas.
+Live at <https://aestrogreen.github.io/>. Built for www.favstar.christmas.
 
 > Made for India, the USA, the UK, the EU and Singapore only. We do not offer it for use in any other place. This notice does not change the MIT licence.
 
