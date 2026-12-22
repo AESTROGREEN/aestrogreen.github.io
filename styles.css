@@ -56,7 +56,7 @@ a:focus-visible,.skip:focus-visible{outline:3px solid var(--navy);outline-offset
 }
 
 /* Shelves */
-main{padding:24px 0 56px}
+main.wrap{padding-bottom:56px}
 .shelf{margin-top:32px}
 .shelf h2{margin:0;font-size:clamp(28px,5vw,38px);line-height:1.15;color:var(--navy)}
 .shelf .note{margin:6px 0 0;font-size:16px;color:var(--ink)}
