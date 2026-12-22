@@ -1,4 +1,4 @@
-# Fav Star Christmas
+# INAM
 
 A small static page of free presents: open source skills and apps.
 Live at <https://aestrogreen.github.io/>. Built for www.favstar.christmas.
