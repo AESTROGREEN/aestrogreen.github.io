@@ -3,17 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wLjCLK3iXDDZFqfv4kabBOBzx5owYpDBt5psTRsRSdI='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-h8tUsuRe5UT3haVStaCfzq54wsLNw17mLvccVSxqw4Y='; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>INAM: page not found</title>
 <meta name="description" content="This page is not here. The presents are on the home page.">
 <meta name="theme-color" content="#0B1F3A">
+<base href="/">
 <!-- The sha256 above belongs to this script. Change both together. -->
 <script>
 // arbx10.github.io keeps this site one folder down. Every other address has it at the root.
-const base = document.createElement('base')
-base.href = location.hostname === 'arbx10.github.io' ? '/' + location.pathname.split('/')[1] + '/' : '/'
-document.head.append(base)
+if (location.hostname === 'arbx10.github.io') document.querySelector('base').href = '/' + location.pathname.split('/').find(Boolean) + '/'
 </script>
 <link rel="icon" href="img/star-gold.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Ubuntu-B.ttf" as="font" type="font/ttf" crossorigin>
