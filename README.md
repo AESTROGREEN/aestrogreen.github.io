@@ -1,4 +1,4 @@
-# INAM
+# FREE FOREVER
 
 A small static page of free presents: open source skills and apps.
 Live at <https://aestrogreen.github.io/> and <https://arbx10.github.io/favstar-christmas/>.
