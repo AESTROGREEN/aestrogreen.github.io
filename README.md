@@ -1,7 +1,7 @@
 # FREE FOREVER
 
 A small static page of free presents: open source skills and apps.
-Live at <https://aestrogreen.github.io/> and <https://arbx10.github.io/favstar-christmas/>.
+Live at <https://favstarsupport.github.io/> and <https://arbx10.github.io/favstar-christmas/>.
 
 > Made for India, the USA, the UK, the EU and Singapore only. We do not offer it for use in any other place. This notice does not change the MIT licence.
 
