@@ -1,10 +1,10 @@
 # FREE FOREVER page, main address: scope
 
-Read from the code on 25 Dec 2026. Update this file when the code changes.
+Read from the code on 28 Dec 2026. Update this file when the code changes.
 
 ## What it does and who uses it
 
-- One static page that lists 20 free skills and apps, with download links.
+- One static page that lists 18 free skills and apps, with download links.
 - Users: anyone in the places named in the README.
 
 ## Stack and hosting
