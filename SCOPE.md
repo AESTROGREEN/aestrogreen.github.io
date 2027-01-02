@@ -9,7 +9,7 @@ Read from the code on 28 Dec 2026. Update this file when the code changes.
 
 ## Stack and hosting
 
-- Plain HTML and CSS, with no JavaScript.
+- Plain HTML and CSS. Only the 404 page has a script, one line that fixes its folder.
 - GitHub Pages hosts it at <https://aestrogreen.github.io/>.
 - A second copy runs at <https://arbx10.github.io/favstar-christmas/>.
 - The live app pages sit only in that second copy.
